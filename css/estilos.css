@@ -1,0 +1,311 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f7f4;   
+  color: #111;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  background-color: #0b3d2e;   
+  color: #ffffff;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-left h1 {
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.main-nav {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.nav-link {
+  color: #e0f2f1;
+  text-decoration: none;
+}
+
+.nav-link.activo {
+  color: #cddc39;      
+  font-weight: bold;
+}
+
+#btn-tema {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 4px;
+  background-color: #10251c;  
+  color: #cddc39;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+main {
+  flex: 1;
+}
+
+.pagina-home,
+.pagina-contacto {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.nombre-alumno {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.tarjeta {
+  background-color: #e0efe6;   
+  border-radius: 20px;
+  padding: 24px 32px;
+  max-width: 650px;
+  margin: 0 auto;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+
+
+.tarjeta-perfil {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr; 
+  align-items: center;
+  gap: 20px;
+}
+
+.datos p {
+  margin-bottom: 8px;
+  background-color: #b2df8a; 
+  padding: 6px 10px;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.datos .etiqueta {
+  font-weight: bold;
+}
+
+.foto-contenedor {
+  display: flex;
+  justify-content: center;
+}
+
+.foto-perfil {
+  width: 160px;
+  height: 160px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.botones-home {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.btn-home {
+  display: inline-block;
+  min-width: 180px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  background-color: #2e7d32;   
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.formulario-tarjeta form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grupo-campo {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  column-gap: 12px;
+  row-gap: 4px;
+  align-items: center;
+  text-align: left;
+}
+
+.grupo-campo label {
+  justify-self: end;
+  color: #123124;
+}
+
+.grupo-campo input,
+.grupo-campo textarea {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #6b8f7a;
+  background-color: #f8fffb;
+}
+
+.grupo-campo .error {
+  grid-column: 2 / 3;
+  font-size: 0.75rem;
+  color: #ff5252;
+  min-height: 0.9rem;
+}
+
+.botones-form {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.btn-form {
+  min-width: 120px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.btn-enviar {
+  background-color: #388e3c;   
+}
+
+.btn-borrar {
+  background-color: #00796b;   
+}
+
+.mensaje-exito {
+  margin-top: 10px;
+  text-align: center;
+  color: #1b5e20;
+  font-size: 0.9rem;
+  font-weight: bold;
+  min-height: 1rem;
+}
+
+.site-footer {
+  background-color: #0b3d2e;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: #e0f2f1;
+}
+
+.site-footer p {
+  flex: 1;
+  text-align: center;
+}
+
+.logo-footer {
+  height: 32px;
+}
+
+body.modo-oscuro {
+  background-color: #050b09;   
+  color: #e0f2f1;
+}
+
+body.modo-oscuro .site-header {
+  background-color: #020806;
+}
+
+body.modo-oscuro .site-footer {
+  background-color: #020806;
+  color: #cfd8dc;
+}
+
+body.modo-oscuro .tarjeta {
+  background-color: #0f1d18;   
+  box-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+
+body.modo-oscuro .datos p {
+  background-color: #1b5e20;
+  color: #e8f5e9;
+}
+
+body.modo-oscuro .grupo-campo input,
+body.modo-oscuro .grupo-campo textarea {
+  background-color: #07100d;
+  color: #e0f2f1;
+  border-color: #27463a;
+}
+
+body.modo-oscuro .btn-home,
+body.modo-oscuro .btn-enviar,
+body.modo-oscuro .btn-borrar {
+  box-shadow: 0 0 6px rgba(0,0,0,0.6);
+}
+
+body.modo-oscuro .btn-home {
+  background-color: #43a047;
+}
+
+body.modo-oscuro .btn-enviar {
+  background-color: #2e7d32;
+}
+
+body.modo-oscuro .btn-borrar {
+  background-color: #00897b;
+}
+
+body.modo-oscuro .mensaje-exito {
+  color: #76ff03;
+}
+
+body.modo-oscuro #btn-tema {
+  background-color: #07100d;
+  color: #cddc39;
+}
+
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .tarjeta-perfil {
+    grid-template-columns: 1fr;
+  }
+
+  .grupo-campo {
+    grid-template-columns: 1fr;
+  }
+
+  .grupo-campo label {
+    justify-self: flex-start;
+  }
+}
